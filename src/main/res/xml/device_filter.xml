@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MOXA UPort 1150 / 1150I (VID: 0x110A = 4362, PID: 0x1150 = 4432) -->
+    <usb-device vendor-id="4362" product-id="4432" />
+    <!-- MOXA UPort 1130 / 1130I (VID: 0x110A = 4362, PID: 0x1130 = 4400) -->
+    <usb-device vendor-id="4362" product-id="4400" />
+    <!-- MOXA UPort 1110 (VID: 0x110A = 4362, PID: 0x1110 = 4368) -->
+    <usb-device vendor-id="4362" product-id="4368" />
+</resources>
